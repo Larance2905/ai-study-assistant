@@ -4,4 +4,5 @@ langchain-text-splitters
 sentence-transformers
 chromadb
 google-genai
+google-genai>=2.33.0
 python-dotenv
